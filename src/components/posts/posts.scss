@@ -1,0 +1,13 @@
+@import "../../style.scss";
+
+.posts {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 30px;
+  padding: 20px;
+
+  @include mobile {
+    grid-template-columns: 1fr;
+    padding: 10px;
+  }
+}

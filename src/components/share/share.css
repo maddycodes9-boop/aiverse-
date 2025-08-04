@@ -1,0 +1,192 @@
+.theme-light .share {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border-radius: 16px;
+  background-color: white;
+  color: #000;
+  margin-bottom: 20px;
+  transition: background-color 0.3s ease;
+}
+.theme-light .share .container {
+  padding: 20px;
+}
+.theme-light .share .container .top {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.theme-light .share .container .top img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.theme-light .share .container .top input {
+  flex: 1;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 9999px;
+  font-size: 15px;
+  background-color: #f6f3f3;
+  color: #000;
+  transition: background-color 0.2s ease;
+  cursor: pointer;
+}
+.theme-light .share .container .top input:focus {
+  cursor: text;
+  background-color: white;
+  outline: 1px solid lightgray;
+}
+.theme-light .share .container .expanded-content {
+  margin-top: 16px;
+}
+.theme-light .share .container .expanded-content textarea {
+  width: 97%;
+  border: 1px solid lightgray;
+  border-radius: 10px;
+  padding: 14px;
+  font-size: 15px;
+  background-color: white;
+  color: #000;
+  transition: border 0.2s ease;
+}
+.theme-light .share .container .expanded-content textarea:focus {
+  border-color: #5271ff;
+  outline: none;
+}
+.theme-light .share .container hr {
+  margin: 16px 0;
+  border: none;
+  height: 1px;
+  background-color: lightgray;
+}
+.theme-light .share .container .bottom {
+  display: flex;
+  justify-content: flex-end;
+}
+.theme-light .share .container .bottom .right {
+  display: flex;
+  gap: 10px;
+}
+.theme-light .share .container .bottom .right button {
+  border: none;
+  padding: 10px 24px;
+  font-size: 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.theme-light .share .container .bottom .right button:first-child {
+  background-color: #f6f3f3;
+  color: #000;
+}
+.theme-light .share .container .bottom .right button:first-child:hover {
+  background-color: lightgray;
+}
+.theme-light .share .container .bottom .right button:last-child {
+  background-color: #5271ff;
+  color: #fff;
+}
+.theme-light .share .container .bottom .right button:last-child:disabled {
+  background-color: rgb(184, 196.7225433526, 255);
+  cursor: not-allowed;
+}
+.theme-light .share .container .bottom .right button:last-child:hover:not(:disabled) {
+  background-color: rgb(56.5, 92.0693641618, 255);
+}
+.theme-dark .share {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border-radius: 16px;
+  background-color: #222;
+  color: whitesmoke;
+  margin-bottom: 20px;
+  transition: background-color 0.3s ease;
+}
+.theme-dark .share .container {
+  padding: 20px;
+}
+.theme-dark .share .container .top {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.theme-dark .share .container .top img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.theme-dark .share .container .top input {
+  flex: 1;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 9999px;
+  font-size: 15px;
+  background-color: #333;
+  color: whitesmoke;
+  transition: background-color 0.2s ease;
+  cursor: pointer;
+}
+.theme-dark .share .container .top input:focus {
+  cursor: text;
+  background-color: #222;
+  outline: 1px solid #444;
+}
+.theme-dark .share .container .expanded-content {
+  margin-top: 16px;
+}
+.theme-dark .share .container .expanded-content textarea {
+  width: 97%;
+  border: 1px solid #444;
+  border-radius: 10px;
+  padding: 14px;
+  font-size: 15px;
+  background-color: #222;
+  color: whitesmoke;
+  transition: border 0.2s ease;
+}
+.theme-dark .share .container .expanded-content textarea:focus {
+  border-color: #5271ff;
+  outline: none;
+}
+.theme-dark .share .container hr {
+  margin: 16px 0;
+  border: none;
+  height: 1px;
+  background-color: #444;
+}
+.theme-dark .share .container .bottom {
+  display: flex;
+  justify-content: flex-end;
+}
+.theme-dark .share .container .bottom .right {
+  display: flex;
+  gap: 10px;
+}
+.theme-dark .share .container .bottom .right button {
+  border: none;
+  padding: 10px 24px;
+  font-size: 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.theme-dark .share .container .bottom .right button:first-child {
+  background-color: #333;
+  color: whitesmoke;
+}
+.theme-dark .share .container .bottom .right button:first-child:hover {
+  background-color: #444;
+}
+.theme-dark .share .container .bottom .right button:last-child {
+  background-color: #5271ff;
+  color: #fff;
+}
+.theme-dark .share .container .bottom .right button:last-child:disabled {
+  background-color: rgb(184, 196.7225433526, 255);
+  cursor: not-allowed;
+}
+.theme-dark .share .container .bottom .right button:last-child:hover:not(:disabled) {
+  background-color: rgb(56.5, 92.0693641618, 255);
+}/*# sourceMappingURL=share.css.map */

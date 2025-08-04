@@ -1,0 +1,116 @@
+@import "../../style.scss";
+
+.share {
+  @include themify($themes) {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    border-radius: 16px;
+    background-color: themed("bg");
+    color: themed("textColor");
+    margin-bottom: 20px;
+    transition: background-color 0.3s ease;
+
+    .container {
+      padding: 20px;
+
+      .top {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+
+        img {
+          width: 44px;
+          height: 44px;
+          border-radius: 50%;
+          object-fit: cover;
+        }
+
+        input {
+          flex: 1;
+          padding: 12px 16px;
+          border: none;
+          border-radius: 9999px;
+          font-size: 15px;
+          background-color: themed("bgSoft");
+          color: themed("textColor");
+          transition: background-color 0.2s ease;
+          cursor: pointer;
+
+          &:focus {
+            cursor: text;
+            background-color: themed("bg");
+            outline: 1px solid themed("border");
+          }
+        }
+      }
+
+      .expanded-content {
+        margin-top: 16px;
+
+        textarea {
+          width: 97%;
+          border: 1px solid themed("border");
+          border-radius: 10px;
+          padding: 14px;
+          font-size: 15px;
+          background-color: themed("bg");
+          color: themed("textColor");
+          transition: border 0.2s ease;
+
+          &:focus {
+            border-color: #5271ff;
+            outline: none;
+          }
+        }
+      }
+
+      hr {
+        margin: 16px 0;
+        border: none;
+        height: 1px;
+        background-color: themed("border");
+      }
+
+      .bottom {
+        display: flex;
+        justify-content: flex-end;
+
+        .right {
+          display: flex;
+          gap: 10px;
+
+          button {
+            border: none;
+            padding: 10px 24px;
+            font-size: 14px;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: background-color 0.2s ease, color 0.2s ease;
+
+            &:first-child {
+              background-color: themed("bgSoft");
+              color: themed("textColor");
+
+              &:hover {
+                background-color: themed("border");
+              }
+            }
+
+            &:last-child {
+              background-color: #5271ff;
+              color: #fff;
+
+              &:disabled {
+                background-color: lighten(#5271ff, 20%);
+                cursor: not-allowed;
+              }
+
+              &:hover:not(:disabled) {
+                background-color: darken(#5271ff, 5%);
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
